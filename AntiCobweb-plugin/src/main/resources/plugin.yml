@@ -1,0 +1,28 @@
+name: AntiCobweb
+version: ${project.version}
+main: com.turtle.anticobweb.AntiCobwebPlugin
+api-version: '1.21'
+folia-supported: true
+softdepend: [TurtleCore, PvPManager]
+description: Anti cobweb spam plugin - kicks players who place cobweb
+
+commands:
+  anticobweb:
+    description: AntiCobweb main command
+    aliases: [acw]
+    usage: /<command> [wand|create|remove|list|reload]
+    permission: anticobweb.use
+
+permissions:
+  anticobweb.use:
+    description: Use AntiCobweb commands
+    default: true
+  anticobweb.admin:
+    description: Admin permission for AntiCobweb (wand, create, remove, reload)
+    default: op
+  anticobweb.bypass:
+    description: Bypass cobweb detection
+    default: false
+  anticobweb.alert:
+    description: Receive alerts when a player is kicked for cobweb
+    default: op

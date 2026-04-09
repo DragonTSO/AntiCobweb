@@ -1,0 +1,36 @@
+# ============================================
+# AntiCobweb Configuration
+# Plugin chống đặt cobweb - kick ngay lập tức
+# ============================================
+
+# Bật chế độ debug (xem log chi tiết trong console)
+debug: true
+
+# Yêu cầu đang trong PvP combat (PvPManager) mới kiểm tra
+# false = chặn cobweb trong region bất kể có đang PvP hay không
+# true = chỉ chặn khi đang combat (cần PvPManager)
+require-pvp-combat: false
+
+# Giữ đồ khi bị giết do phạt
+keep-inventory: true
+
+# Tin nhắn (hỗ trợ color code &)
+messages:
+  punished: "&c&l✖ &cBạn đã bị kick vì đặt cobweb!"
+  alert: "&c&l⚠ &f{player} &cđã bị kick vì đặt cobweb trong &f{world}&c!"
+
+# ============================================
+# Khu vực được giám sát (dựa trên tọa độ)
+# Để trống {} để kiểm tra ở mọi nơi
+# ============================================
+# Ví dụ:
+# regions:
+#   pvp_arena:
+#     world: world
+#     min-x: -100
+#     min-y: -64
+#     min-z: -100
+#     max-x: 100
+#     max-y: 320
+#     max-z: 100
+regions: {}
